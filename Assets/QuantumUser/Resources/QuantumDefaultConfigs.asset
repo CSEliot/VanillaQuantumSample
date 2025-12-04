@@ -372,7 +372,7 @@ MonoBehaviour:
     Guid:
       Value: 989833813657441583
   UpdateInterval: 1
-  PathQuality: 1
+  PathQuality: 2
   CachedWaypointCount: 6
   MaxRepathTimeout:
     RawValue: 327680
@@ -393,9 +393,9 @@ MonoBehaviour:
   MovementType: 1
   VerticalPositioning: 1
   Speed:
-    RawValue: 229376
+    RawValue: 655360
   AngularSpeed:
-    RawValue: 1310720
+    RawValue: 11796480
   Acceleration:
     RawValue: 1310720
   StoppingDistance:

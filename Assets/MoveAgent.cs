@@ -9,7 +9,8 @@ public class MoveAgent : MonoBehaviour
     void Start()
     {
         var navMeshAgent = GetComponent<NavMeshAgent>();
-        navMeshAgent.SetDestination(new Vector3(31.5252571f, 5.93732548f, 64.9884872f));
+        if(this.enabled)
+            navMeshAgent.SetDestination(new Vector3(31.5252571f, 5.93732548f, 64.9884872f));
     }
 
     // Update is called once per frame

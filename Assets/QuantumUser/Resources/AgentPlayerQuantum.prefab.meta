@@ -1,8 +1,9 @@
 fileFormatVersion: 2
-guid: 3a9086c3938d70925b34fb2667fb154c
-NativeFormatImporter:
+guid: a0f54483add117b70bf123eb8b1584c5
+labels:
+- QuantumAsset
+PrefabImporter:
   externalObjects: {}
-  mainObjectFileID: 23800000
   userData: 
   assetBundleName: 
   assetBundleVariant: 
