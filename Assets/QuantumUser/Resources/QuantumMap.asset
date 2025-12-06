@@ -55,11 +55,11 @@ MonoBehaviour:
         RawValue: 65536
     Position:
       X:
-        RawValue: 2066039
+        RawValue: -432537
       Y:
-        RawValue: 394526
+        RawValue: -255590
       Z:
-        RawValue: 4259085
+        RawValue: 4677959
     PhysicsMaterial:
       Id:
         Value: 0
@@ -101,7 +101,7 @@ MonoBehaviour:
       X:
         RawValue: 4023910
       Y:
-        RawValue: 314572
+        RawValue: -484966
       Z:
         RawValue: 2440560
     PhysicsMaterial:
@@ -116,11 +116,11 @@ MonoBehaviour:
       RawValue: 0
     BoxExtents:
       X:
-        RawValue: 1491516
+        RawValue: 1491494
       Y:
         RawValue: 32768
       Z:
-        RawValue: 639135
+        RawValue: 639125
     SmoothSphereMeshCollisions: 0
     StaticData:
       Name: BoxStaticCollider
@@ -145,7 +145,7 @@ MonoBehaviour:
       X:
         RawValue: 4915200
       Y:
-        RawValue: 314572
+        RawValue: -484966
       Z:
         RawValue: 3781427
     PhysicsMaterial:
@@ -160,11 +160,11 @@ MonoBehaviour:
       RawValue: 0
     BoxExtents:
       X:
-        RawValue: 2144054
+        RawValue: 2144021
       Y:
         RawValue: 32768
       Z:
-        RawValue: 639135
+        RawValue: 639125
     SmoothSphereMeshCollisions: 0
     StaticData:
       Name: BoxStaticCollider (1)
@@ -180,18 +180,62 @@ MonoBehaviour:
       X:
         RawValue: 0
       Y:
-        RawValue: -3412
+        RawValue: 0
+      Z:
+        RawValue: -5837
+      W:
+        RawValue: 65275
+    Position:
+      X:
+        RawValue: 2893131
+      Y:
+        RawValue: -235740
+      Z:
+        RawValue: 5224756
+    PhysicsMaterial:
+      Id:
+        Value: 0
+    ShapeType: 2
+    SphereRadius:
+      RawValue: 0
+    CapsuleRadius:
+      RawValue: 0
+    CapsuleHeight:
+      RawValue: 0
+    BoxExtents:
+      X:
+        RawValue: 1491494
+      Y:
+        RawValue: 32768
+      Z:
+        RawValue: 414083
+    SmoothSphereMeshCollisions: 0
+    StaticData:
+      Name: BoxStaticCollider (2)
+      Tag: Untagged
+      Layer: 0
+      Asset:
+        Id:
+          Value: 0
+      IsTrigger: 0
+      ColliderIndex: 3
+      MutableMode: 0
+  - Rotation:
+      X:
+        RawValue: -5153
+      Y:
+        RawValue: 65333
       Z:
         RawValue: 0
       W:
-        RawValue: 65447
+        RawValue: 0
     Position:
       X:
-        RawValue: 2975334
+        RawValue: 16101
       Y:
-        RawValue: 314572
+        RawValue: -212803
       Z:
-        RawValue: 4862771
+        RawValue: 5231179
     PhysicsMaterial:
       Id:
         Value: 0
@@ -208,17 +252,17 @@ MonoBehaviour:
       Y:
         RawValue: 32768
       Z:
-        RawValue: 639135
+        RawValue: 414083
     SmoothSphereMeshCollisions: 0
     StaticData:
-      Name: BoxStaticCollider (2)
+      Name: BoxStaticCollider (3)
       Tag: Untagged
       Layer: 0
       Asset:
         Id:
           Value: 0
       IsTrigger: 0
-      ColliderIndex: 3
+      ColliderIndex: 4
       MutableMode: 0
   - Rotation:
       X:
@@ -226,20 +270,20 @@ MonoBehaviour:
       Y:
         RawValue: 0
       Z:
-        RawValue: 0
+        RawValue: -12737
       W:
-        RawValue: 65536
+        RawValue: 64286
     Position:
       X:
-        RawValue: 0
+        RawValue: 2970464
       Y:
-        RawValue: 0
+        RawValue: 67035
       Z:
-        RawValue: 0
+        RawValue: 3853350
     PhysicsMaterial:
       Id:
         Value: 0
-    ShapeType: 4
+    ShapeType: 2
     SphereRadius:
       RawValue: 0
     CapsuleRadius:
@@ -248,21 +292,65 @@ MonoBehaviour:
       RawValue: 0
     BoxExtents:
       X:
-        RawValue: 0
+        RawValue: 1491494
       Y:
-        RawValue: 0
+        RawValue: 32768
       Z:
-        RawValue: 0
-    SmoothSphereMeshCollisions: 1
+        RawValue: 414083
+    SmoothSphereMeshCollisions: 0
     StaticData:
-      Name: Terrain
+      Name: BoxStaticCollider (4)
       Tag: Untagged
       Layer: 0
       Asset:
         Id:
           Value: 0
       IsTrigger: 0
-      ColliderIndex: 4
+      ColliderIndex: 5
+      MutableMode: 0
+  - Rotation:
+      X:
+        RawValue: 0
+      Y:
+        RawValue: 0
+      Z:
+        RawValue: 12504
+      W:
+        RawValue: 64331
+    Position:
+      X:
+        RawValue: 235647
+      Y:
+        RawValue: 60481
+      Z:
+        RawValue: 3859772
+    PhysicsMaterial:
+      Id:
+        Value: 0
+    ShapeType: 2
+    SphereRadius:
+      RawValue: 0
+    CapsuleRadius:
+      RawValue: 0
+    CapsuleHeight:
+      RawValue: 0
+    BoxExtents:
+      X:
+        RawValue: 1491516
+      Y:
+        RawValue: 32768
+      Z:
+        RawValue: 414083
+    SmoothSphereMeshCollisions: 0
+    StaticData:
+      Name: BoxStaticCollider (5)
+      Tag: Untagged
+      Layer: 0
+      Asset:
+        Id:
+          Value: 0
+      IsTrigger: 0
+      ColliderIndex: 6
       MutableMode: 0
   MapEntities:
   - Components:
@@ -272,7 +360,8 @@ MonoBehaviour:
     - rid: 3181010892196151299
     - rid: 3181010892196151300
     - rid: 3181010892196151301
-  SerializedTriangleDataUncompressedSize: 9449504
+    - rid: 3181010892196151302
+  SerializedTriangleDataUncompressedSize: 8
   references:
     version: 2
     RefIds:
@@ -339,7 +428,7 @@ MonoBehaviour:
         Config:
           Value: 58
         Mass:
-          RawValue: 6553600
+          RawValue: 65536
         Drag:
           RawValue: 32768
         AngularDrag:
@@ -356,7 +445,7 @@ MonoBehaviour:
         GravityScale:
           _hasValue: 1
           _value:
-            RawValue: 131072
+            RawValue: 65536
         InertiaScale:
           _hasValue: 0
           _value:
@@ -416,11 +505,11 @@ MonoBehaviour:
           _hasValue: 1
           _value:
             X:
-              RawValue: 2066039
+              RawValue: -432537
             Y:
-              RawValue: 394526
+              RawValue: -255590
             Z:
-              RawValue: 4259085
+              RawValue: 4677959
         InitialTargetNavMesh:
           Id:
             Value: 0
@@ -434,3 +523,15 @@ MonoBehaviour:
           RawValue: 655360
         Acceleration:
           RawValue: 0
+    - rid: 3181010892196151302
+      type: {class: AgentComponentPrototype, ns: Quantum.Prototypes, asm: Quantum.Simulation}
+      data:
+        forceVector:
+          X:
+            RawValue: 39321600
+          Y:
+            RawValue: 39321600
+          Z:
+            RawValue: 39321600
+        frequency:
+          RawValue: 728177777777770496

@@ -300,6 +300,12 @@ MonoBehaviour:
     SystemName: 
     StartDisabled: 0
     Children: []
+  - SystemType:
+      AssemblyQualifiedName: Quantum.MoveAgentTest, Quantum.Simulation, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+    SystemName: 
+    StartDisabled: 0
+    Children: []
 --- !u!114 &7381124427995828610
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -375,7 +381,7 @@ MonoBehaviour:
   PathQuality: 2
   CachedWaypointCount: 6
   MaxRepathTimeout:
-    RawValue: 327680
+    RawValue: 65536
   LineOfSightFunneling: 0
   DynamicLineOfSight: 0
   DynamicLineOfSightWaypointRange:
@@ -383,27 +389,27 @@ MonoBehaviour:
   AutomaticTargetCorrection: 1
   AutomaticTargetCorrectionRadius:
     RawValue: 65536
-  EnableWaypointDetectionAxis: 0
+  EnableWaypointDetectionAxis: 1
   WaypointDetectionAxisExtend:
     RawValue: 32768
   WaypointDetectionAxisOffset:
-    RawValue: 0
+    RawValue: 6554
   DefaultWaypointDetectionDistance:
     RawValue: 655
   MovementType: 1
   VerticalPositioning: 1
   Speed:
-    RawValue: 655360
+    RawValue: 1310720
   AngularSpeed:
     RawValue: 11796480
   Acceleration:
-    RawValue: 1310720
+    RawValue: 6553534464
   StoppingDistance:
     RawValue: 655
   AutoBraking: 0
   AutoBrakingDistance:
     RawValue: 32768
-  ClampAgentToNavmesh: 0
+  ClampAgentToNavmesh: 1
   ClampAgentToNavmeshCorrection:
     RawValue: 16384
   AvoidanceType: 2

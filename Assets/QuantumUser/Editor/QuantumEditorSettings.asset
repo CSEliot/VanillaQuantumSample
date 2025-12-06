@@ -20,7 +20,7 @@ MonoBehaviour:
   QuantumToolbarZone: 0
   UsePhotonAppVersionsPostprocessor: 1
   EntityComponentInspectorMode: 2
-  AutoBuildOnSceneSave: 110
-  AutoBuildOnPlaymodeChanged: 96
-  AutoBuildOnBuild: 238
+  AutoBuildOnSceneSave: 0
+  AutoBuildOnPlaymodeChanged: 0
+  AutoBuildOnBuild: 0
   AssetGuidOverrides: []

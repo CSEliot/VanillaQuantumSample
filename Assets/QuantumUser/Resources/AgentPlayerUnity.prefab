@@ -15,13 +15,13 @@ GameObject:
   - component: {fileID: 2210568537971516665}
   - component: {fileID: 8446016037019446738}
   - component: {fileID: 5131315524520241659}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: AgentPlayerUnity
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &6985403721106943294
 Transform:
   m_ObjectHideFlags: 0

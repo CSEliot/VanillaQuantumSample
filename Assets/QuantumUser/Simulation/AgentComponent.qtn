@@ -1,0 +1,4 @@
+component AgentComponent {
+    FPVector3 forceVector;
+    FP frequency;
+}

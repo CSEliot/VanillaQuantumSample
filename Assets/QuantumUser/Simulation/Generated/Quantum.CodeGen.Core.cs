@@ -639,6 +639,28 @@ namespace Quantum {
     }
   }
   [StructLayout(LayoutKind.Explicit)]
+  public unsafe partial struct AgentComponent : Quantum.IComponent {
+    public const Int32 SIZE = 32;
+    public const Int32 ALIGNMENT = 8;
+    [FieldOffset(8)]
+    public FPVector3 forceVector;
+    [FieldOffset(0)]
+    public FP frequency;
+    public override readonly Int32 GetHashCode() {
+      unchecked { 
+        var hash = 2741;
+        hash = hash * 31 + forceVector.GetHashCode();
+        hash = hash * 31 + frequency.GetHashCode();
+        return hash;
+      }
+    }
+    public static void Serialize(void* ptr, FrameSerializer serializer) {
+        var p = (AgentComponent*)ptr;
+        FP.Serialize(&p->frequency, serializer);
+        FPVector3.Serialize(&p->forceVector, serializer);
+    }
+  }
+  [StructLayout(LayoutKind.Explicit)]
   public unsafe partial struct AsteroidsAsteroid : Quantum.IComponent {
     public const Int32 SIZE = 8;
     public const Int32 ALIGNMENT = 8;
@@ -776,6 +798,8 @@ namespace Quantum {
       _ISignalAsteroidsSpawnAsteroidSystems = BuildSignalsArray<ISignalAsteroidsSpawnAsteroid>();
       _ComponentSignalsOnAdded = new ComponentReactiveCallbackInvoker[ComponentTypeId.Type.Length];
       _ComponentSignalsOnRemoved = new ComponentReactiveCallbackInvoker[ComponentTypeId.Type.Length];
+      BuildSignalsArrayOnComponentAdded<Quantum.AgentComponent>();
+      BuildSignalsArrayOnComponentRemoved<Quantum.AgentComponent>();
       BuildSignalsArrayOnComponentAdded<Quantum.AsteroidsAsteroid>();
       BuildSignalsArrayOnComponentRemoved<Quantum.AsteroidsAsteroid>();
       BuildSignalsArrayOnComponentAdded<Quantum.AsteroidsPlayerLink>();
@@ -889,6 +913,7 @@ namespace Quantum {
       SerializeInput = Quantum.Input.Serialize;
     }
     static partial void RegisterSimulationTypesGen(TypeRegistry typeRegistry) {
+      typeRegistry.Register(typeof(Quantum.AgentComponent), Quantum.AgentComponent.SIZE);
       typeRegistry.Register(typeof(AssetGuid), AssetGuid.SIZE);
       typeRegistry.Register(typeof(AssetRef), AssetRef.SIZE);
       typeRegistry.Register(typeof(Quantum.AsteroidsAsteroid), Quantum.AsteroidsAsteroid.SIZE);
@@ -978,8 +1003,9 @@ namespace Quantum {
       typeRegistry.Register(typeof(Quantum._globals_), Quantum._globals_.SIZE);
     }
     static partial void InitComponentTypeIdGen() {
-      ComponentTypeId.Reset(ComponentTypeId.BuiltInComponentCount + 5)
+      ComponentTypeId.Reset(ComponentTypeId.BuiltInComponentCount + 6)
         .AddBuiltInComponents()
+        .Add<Quantum.AgentComponent>(Quantum.AgentComponent.Serialize, null, null, ComponentFlags.None)
         .Add<Quantum.AsteroidsAsteroid>(Quantum.AsteroidsAsteroid.Serialize, null, null, ComponentFlags.None)
         .Add<Quantum.AsteroidsPlayerLink>(Quantum.AsteroidsPlayerLink.Serialize, null, null, ComponentFlags.None)
         .Add<Quantum.AsteroidsProjectile>(Quantum.AsteroidsProjectile.Serialize, null, null, ComponentFlags.None)

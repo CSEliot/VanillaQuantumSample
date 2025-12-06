@@ -11,7 +11,8 @@ GameObject:
   - component: {fileID: 8953695300580209798}
   - component: {fileID: 6488068316024994339}
   - component: {fileID: 2716082072643278040}
-  m_Layer: 0
+  - component: {fileID: 7778753634057541085}
+  m_Layer: 3
   m_Name: AgentPlayerQuantum
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -126,14 +127,14 @@ MonoBehaviour:
       IsPersistent: 1
       CompoundShapes: []
     LayerSource: 0
-    Layer: 0
+    Layer: 3
     CallbackFlags:
       Value: 0
   PhysicsBody:
     IsEnabled: 1
     Config2D: 116
     Config3D: 58
-    RotationFreeze: 0
+    RotationFreeze: 5
     InertiaMode: 0
     Mass:
       RawValue: 65536
@@ -228,7 +229,7 @@ MonoBehaviour:
       _value:
         RawValue: 65536
     GravityScale:
-      _hasValue: 0
+      _hasValue: 1
       _value:
         RawValue: 65536
   NavMeshPathfinder:
@@ -241,11 +242,11 @@ MonoBehaviour:
       Target: {fileID: 0}
       Position:
         X:
-          RawValue: 2066039
+          RawValue: -432537
         Y:
-          RawValue: 364118
+          RawValue: 543948
         Z:
-          RawValue: 4259085
+          RawValue: 4677959
       NavMesh:
         Reference: {fileID: 0}
         Asset:
@@ -298,6 +299,28 @@ MonoBehaviour:
   OnEntityDestroyed:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7778753634057541085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560743104774244390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5e7327e322f55af9baa4a00a9b964cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Prototype:
+    forceVector:
+      X:
+        RawValue: 39321600
+      Y:
+        RawValue: 39321600
+      Z:
+        RawValue: 39321600
+    frequency:
+      RawValue: 728177777777770496
 --- !u!1 &2072554140371334925
 GameObject:
   m_ObjectHideFlags: 0
@@ -310,7 +333,7 @@ GameObject:
   - component: {fileID: 2347809349075694185}
   - component: {fileID: 912072030620796391}
   - component: {fileID: 8855448825634526918}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Capsule
   m_TagString: Untagged
   m_Icon: {fileID: 0}

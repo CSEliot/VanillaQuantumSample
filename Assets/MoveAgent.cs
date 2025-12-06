@@ -8,9 +8,10 @@ public class MoveAgent : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        var destinationLocation = GameObject.Find("Destination Cube").transform.position;
         var navMeshAgent = GetComponent<NavMeshAgent>();
         if(this.enabled)
-            navMeshAgent.SetDestination(new Vector3(31.5252571f, 5.93732548f, 64.9884872f));
+            navMeshAgent.SetDestination(destinationLocation);
     }
 
     // Update is called once per frame

@@ -17,7 +17,7 @@ MonoBehaviour:
     Guid:
       Value: 479017824350568640
   Name: QuantumNavMesh
-  SerializeType: 0
+  SerializeType: 1
   RegionMaskBlockCount: 8
   DataAsset:
     Id:
@@ -31,4 +31,4 @@ MonoBehaviour:
     Y:
       RawValue: -8388608
   MinAgentRadius:
-    RawValue: 131072
+    RawValue: 32768
